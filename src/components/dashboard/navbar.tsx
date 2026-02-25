@@ -1,5 +1,7 @@
 'use client'
 
+import { supabase } from '@/lib/supabase'
+import { useRouter } from 'next/navigation'
 import { Search, Bell, ChevronDown } from 'lucide-react'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
@@ -15,15 +17,24 @@ import {
 import { Badge } from '@/components/ui/badge'
 
 interface NavbarProps {
-  title: string
+  title?: string
 }
 
 export function Navbar({ title }: NavbarProps) {
+  const router = useRouter()
+
+  const handleLogout = async () => {
+    await supabase.auth.signOut()
+    router.push('/login')
+  }
+
   return (
     <header className="fixed top-0 right-0 left-64 h-16 bg-white border-b border-gray-200 z-30 flex items-center px-6 shadow-sm">
       {/* Page Title */}
       <div className="flex-1">
-        <h1 className="text-xl font-semibold text-gray-900">{title}</h1>
+        <h1 className="text-xl font-semibold text-gray-900">
+          {title ?? "Dashboard"}
+        </h1>
       </div>
 
       {/* Search Bar */}
@@ -94,7 +105,12 @@ export function Navbar({ title }: NavbarProps) {
             <DropdownMenuItem>Settings</DropdownMenuItem>
             <DropdownMenuItem>Help & Support</DropdownMenuItem>
             <DropdownMenuSeparator />
-            <DropdownMenuItem className="text-red-600">Logout</DropdownMenuItem>
+            <DropdownMenuItem
+              className="text-red-600"
+              onClick={handleLogout}
+            >
+              Logout
+            </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
       </div>

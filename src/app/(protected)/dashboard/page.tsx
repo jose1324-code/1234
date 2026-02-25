@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { StatsCards } from '@/components/dashboard/stats-cards'
 import { Charts } from '@/components/dashboard/charts'
 import { RecentActivity } from '@/components/dashboard/recent-activity'
@@ -8,7 +7,6 @@ import { QuickActions } from '@/components/dashboard/quick-actions'
 
 export default function DashboardPage() {
   return (
-    <DashboardLayout title="My Dashboard">
       <div className="space-y-6">
         {/* Welcome Section */}
         <div className="mb-8">
@@ -32,6 +30,5 @@ export default function DashboardPage() {
           </div>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

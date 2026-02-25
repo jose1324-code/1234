@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -8,7 +7,6 @@ import { MessageCircle, Send, Bot, User, Phone, Heart } from 'lucide-react'
 
 export default function ChatbotPage() {
   return (
-    <DashboardLayout title="Mental Health Chatbot">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -115,6 +113,5 @@ export default function ChatbotPage() {
           </div>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

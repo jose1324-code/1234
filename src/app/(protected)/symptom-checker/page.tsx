@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -8,7 +7,6 @@ import { Stethoscope, Send, Bot, User, AlertTriangle, ChevronRight } from 'lucid
 
 export default function SymptomCheckerPage() {
   return (
-    <DashboardLayout title="Symptom Checker">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -141,6 +139,5 @@ export default function SymptomCheckerPage() {
           </div>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

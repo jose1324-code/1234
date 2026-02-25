@@ -1,13 +1,11 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { QrCode, Download, Share2, Shield, Clock, Users, CheckCircle, AlertCircle } from 'lucide-react'
 
 export default function DoctorAccessPage() {
   return (
-    <DashboardLayout title="Doctor Access">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -140,6 +138,5 @@ export default function DoctorAccessPage() {
           </Card>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

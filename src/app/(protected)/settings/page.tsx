@@ -1,6 +1,4 @@
 'use client'
-
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -9,7 +7,6 @@ import { Bell, Shield, Palette, Globe, Database, HelpCircle, Mail, Smartphone, M
 
 export default function SettingsPage() {
   return (
-    <DashboardLayout title="Settings">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -268,6 +265,5 @@ export default function SettingsPage() {
           </CardContent>
         </Card>
       </div>
-    </DashboardLayout>
   )
 }

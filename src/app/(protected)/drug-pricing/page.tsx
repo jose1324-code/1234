@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -8,7 +7,6 @@ import { DollarSign, Search, MapPin, TrendingDown, Store } from 'lucide-react'
 
 export default function DrugPricingPage() {
   return (
-    <DashboardLayout title="Drug Price Detection">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -100,6 +98,5 @@ export default function DrugPricingPage() {
           </Card>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

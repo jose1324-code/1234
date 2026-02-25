@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { TrendingUp, TrendingDown, Activity, Heart, Droplet, Footprints, Moon, Flame } from 'lucide-react'
 import {
@@ -34,7 +33,6 @@ const vitals = [
 
 export default function HealthTrendsPage() {
   return (
-    <DashboardLayout title="Health Trends Analysis">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -197,6 +195,5 @@ export default function HealthTrendsPage() {
           </CardContent>
         </Card>
       </div>
-    </DashboardLayout>
   )
 }

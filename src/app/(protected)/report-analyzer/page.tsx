@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -8,7 +7,6 @@ import { Upload, FileText, Brain, AlertTriangle, CheckCircle } from 'lucide-reac
 
 export default function ReportAnalyzerPage() {
   return (
-    <DashboardLayout title="My Medical Reports">
       <div className="space-y-6">
         {/* Header */}
         <div className="flex items-center justify-between">
@@ -104,6 +102,5 @@ export default function ReportAnalyzerPage() {
           </Card>
         </div>
       </div>
-    </DashboardLayout>
   )
 }

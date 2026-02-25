@@ -1,6 +1,5 @@
 'use client'
 
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
@@ -9,7 +8,6 @@ import { User, Mail, Phone, MapPin, Calendar, Edit, Camera, Shield, Activity } f
 
 export default function ProfilePage() {
   return (
-    <DashboardLayout title="My Profile">
       <div className="space-y-6">
         {/* Profile Header */}
         <Card>
@@ -177,6 +175,5 @@ export default function ProfilePage() {
           </CardContent>
         </Card>
       </div>
-    </DashboardLayout>
   )
 }

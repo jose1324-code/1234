@@ -1,6 +1,4 @@
 'use client'
-
-import { DashboardLayout } from '@/components/dashboard/dashboard-layout'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Activity, TrendingUp, AlertTriangle, Heart, Brain, Wind, Zap, Target, CheckCircle } from 'lucide-react'
 
@@ -14,7 +12,6 @@ const riskCategories = [
 
 export default function RiskPredictionPage() {
   return (
-    <DashboardLayout title="Health Risk Prediction">
       <div className="space-y-6">
         {/* Header */}
         <div>
@@ -142,6 +139,5 @@ export default function RiskPredictionPage() {
           </CardContent>
         </Card>
       </div>
-    </DashboardLayout>
   )
 }
